@@ -1,0 +1,15 @@
+###DOC: Absconding Policy | absconding_policy
+
+###SECTION: Purpose
+To establish guidelines for dealing with situations where an individual or an employee goes missing or leaves without notice or authorization. The policy outlines the steps and actions to be taken by the organization or institution when such an incident occurs.
+
+###SECTION: Process
+• If an employee is absent for three continuous Working days, Show Cause Notice/ Warning Email is issued. If she/he fails to respond within seven working days from the day of show cause notice, employment shall stand terminated
+• Show Cause Notice's dispatch date is considered as date of termination
+• Respective managers are responsible for intimate concerned HR about uninformed continuous absence from work
+• The HR team contacts the employee on the personal number and personal email ID provided during joining
+• If there is no response for seven working days, the HR team deactivatesaccess from the mails, portal and sends termination email to the employee and a registered post to employee’s permanent address provided during joining
+• Employees will not be eligible for any leave encashment and experience certificate from the company. Salary will be credited only against the total number of working days
+• If the company assets are due to the absconded employee, they are recovered from the salary
+• If the employee wants to re-join after a long absence, he/she must provide an explanation to the HR and reporting manager in writing. In case of any discrepancy management has the right to intervene and investigate
+• Re-joining will be considered on a case-to-case basis.

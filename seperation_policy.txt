@@ -1,0 +1,50 @@
+###DOC: Employee Seperation Policy | seperation_policy
+
+###SECTION: Purpose
+The policy aims to ensure separation from the company's services in all aspects.
+
+###SECTION: Scope
+The Separation Policy is applied to all employees and at all levels on the company's rolls. Separation between employer and employee can be categorized as below.
+• Voluntary and Involuntary Resignation  
+• Absconding  
+• Termination
+
+###SECTION: Resignation
+• When an employee wants to resign, he/she is required to visit HRMS and apply for resignation.
+• Upon the resignation, the company reserves the right to release them at its discretion, but the release must occur within 60 days of the resignation date.
+• Employees in the notice period are not allowed to take leave, however in case of leaves taken on emergency grounds during the notice period the last working date will be extended by the equivalent number of days.
+• It is essential that necessary project-related information / documents are transferred to another designated team member under the supervision of the Team Lead or Reporting Manager as appropriate Full and final settlement, i.e., calculation of the amount payable to the employee will be made within 45-60 days from the last working day basis on clearance from all the relevant departments.
+• Employees must be under PalTech payroll to be eligible for Bonus (Annual/Retention). Employees serving the notice period are also not entitled to a bonus (Annual/Retention).
+• Experience Letter will be issued post completion full and final settlement.
+• The above process may not be applicable in case the separation is due to misconduct/absconding.
+
+###SECTION: Absconding / Because of unauthorized absence
+• Reporting Manager needs to intimate HR Department for unauthorized absence of the employee for two or more consecutive working days as per leave policy “If an individual is absent for 2 days without prior permission, then disciplinary action will be initiated.”
+• The HR Department shall initiate the Strike-Rule as per the absconding policy.
+• IT team to disable employees’ PalTech access and credentials temporarily.
+• The Full and Final settlement will not be followed in the case of absconding.
+• In case the employee joins before receiving the Letter of Absconding, the HR Department shall revoke the absconding action and necessary disciplinary actions, if required, can be taken as per the Disciplinary Policy.
+
+###SECTION: Termination
+Termination shall be initiated by the HR Department with the approval from the senior management for the following cases:
+• On negative background verification (Red flag) as per final background check report.
+• On discipline and / or behavioral grounds
+
+###SECTION: Eligibility for full and final settlement  
+• Relieving from the services of the organization is subject to acceptance of resignation.
+• The employee must separate in “good standing” to receive the amount payable.
+• Any certification related reimbursements done by the company within last 1 year from the date of exit of the employee is subjected to be deducted in the full and final settlement.
+Note: “Good standing” is defined as an employee who complied with all applicable obligations, voluntarily separating from employment, and having given proper notice period for the resignation and voluntarily separating from employment other than reasons of misconduct / absconding.
+
+###SECTION: Eligibility Criteria to Claim Gratuity
+All permanent employees of PalTech who have completed 5 years of continuous service with the company are eligible to claim gratuity.
+
+###SECTION: Recognition of Past Service in Case of Transfer:
+In case employees are transferred to PalTech from any group company, associate, or predecessor entity or any other entity on an ‘as is where is’ basis, the service rendered with the previous employer shall be treated as continuous service with PalTech for the purpose of gratuity eligibility and computation, in accordance with the Payment of Gratuity Act, 1972. The gratuity liability shall be calculated on the basis of the last drawn wages with PalTech at the time of exit. 
+
+###SECTION: Responsibilities
+• Immediate Reporting Manager - Needs to connect with the resigned employee and add the discussion notes on the HRMS Separation page and make sure relevant knowledge transfer is provided to new team member\ who is the replacement, last working date at the discretion of the manager.
+• Facility Management - To make sure all PalTech resources are returned like books, keys, company ID, card, sim card etc.
+• IT department - To make sure all IT assets are returned such as laptop, charger, headset, dongle etc., deactivation of E-mail, domain account and biometric access.  
+• Human Resources - HR Team needs to connect with resigned employee post approval from reporting manager and add the discussion notes on HRMS Separation portal, to conduct the exit interview on or before the last  working day, HRMS account to be disabled by closing of business hours.
+• Accounts/Payroll Team - To check on available leave balance, eligibility of bonus and gratuity if any, salary due for full and final settlement 

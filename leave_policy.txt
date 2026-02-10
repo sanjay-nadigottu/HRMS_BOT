@@ -1,0 +1,90 @@
+###DOC: Employee Leave Policy | leave_policy
+
+###SECTION: Purpose:To promote good physical and mental health in the workplace and improve people's work-life balance.
+
+###SECTION: Types of leaves:
+• Earned Leave
+• Bereavement Leave
+• Maternity Leave
+• Paternity Leave
+• Sabbatical Leave
+
+###SECTION: Leave Entitlement:
+• Employees are entitled to 20 earned leave per annum during their first two years of their service. These leaves are credited on a pro-rata basis, with 1.66 leaves added to the employee’s leave balance on the 26th of each month.
+• After completing two years of service, employees are entitled to 24 earned leaves per annum, credited on a pro-rata basis, with 2 leaves added to the employee's leave balance on the 26th of each month.
+• Leaves can be carried forward to the following year, with a maximum accumulation of 45 leaves at any given time.
+• Leave Encashment: Employees are eligible for leave encashment if their leave balance exceeds 10 leaves. The amount for encashment is calculated as (Monthly Basic Pay / 30) per day of leave encashed.
+
+###SECTION: Bereavement Leave:
+• Bereavement leave can be availed when an immediate family member (father, mother, spouse, children) of the employee expires
+• A maximum of 5 leaves can be availed
+
+###SECTION: Maternity Leave:
+• All the women employees with at least six months of service with PalTech are eligible for maternity leave
+• Employees are eligible for 182 days of paid leave including holidays
+• Maternity Leave is applicable only for a maximum of 2 conceptions
+• Maternity leave can be availed any time from 24 weeks after conceiving
+• A maximum of 5 working days can be availed for tubectomy if the surgery is performed a year after delivery.
+• In case of miscarriage, the women employee is entitled to avail 42 days of paid leave including holidays
+• In case of adoption of child or childbirth through surrogacy a woman employee is entitled for 84 days of paid leave including holidays, which can be availed on when the child has started living with the parents
+• All legal certificates and required documents must be submitted and a prior notice of a minimum of 3 months should be given to HR to avail any maternity benefits
+• If you suffer complications during childbirth or have other issues, an unpaid leave extension can be requested up to two months.
+
+###SECTION: Paternity Leave:
+• Male employees with at least six months of service with PalTech are eligible
+for paternity leave
+• A maximum of 5 working days of paternity leave can be availed by a male
+employee
+• The paternity leave must be taken within 30 days of childbirth, failing which
+the leaves are lapsed
+• A male employee is eligible to request leave for up to two of his partner's
+conceptions Maximum of 5 working days can be availed for vasectomy
+
+###SECTION: Sabbatical Leave:
+Sabbatical leave may be granted for the following non-commercial, noncompeting purposes:
+• Health and wellness recovery
+• Family care or personal caregiving responsibilities
+
+###SECTION: Application and Approval Process for sabbatical leave:
+• Requests for sabbatical leave must be submitted via email to reporting Manager & HR@pal.tech and in HRMS at least 20 days prior to the proposed start date.
+• The application must include:
+• Proposed duration and intended start & end dates
+• A comprehensive handover and coverage plan
+• Contact details during the leave period
+• Approvals are subject to:
+• Managerial and Department Head review
+• HR review and final authorization
+• Notice of rejoin:
+• Notify respective managers and HR via email
+• Failure to report back or request an extension may be treated as
+• voluntary resignation
+• Approval of sabbatical leave is not automatic and is granted at the sole discretion of the company, based on operational feasibility and business impact.
+• Note: Employees are not permitted to engage in full-time employment with other organizations, especially competitors, during the sabbatical period. 
+
+###SECTION: Compensation & Benefits During Leave:
+• Accrual of benefits such as paid time off, bonus eligibility, and retirement contributions are paused during the sabbatical.
+• Medical insurance will continue during sabbatical leave, subject to policy terms and local regulations.
+• Role changes or promotions upon return from sabbatical will be considered based on business needs and performance alignment
+
+###SECTION: Holidays:
+• All the employees are eligible for 10 days of holiday, which includes fixed and optional holidays for festivals and other government holidays.
+• We have Six (6) fixed holidays and the remaining Four (4) are optional holidays. Optional holidays can be availed as leaves since they are added to your leave balance under the Optional leaves category. Each of the fouroptional holidays is added on a pro-rated basis. i.e., 1st January, 1st April, 1st July and 1st October.
+• Refer to the holiday calendar for fixed holidays.
+
+###SECTION: Holiday calendar:
+S.No Holiday Date Day Type of Holiday
+1 New Year’s Day 01-Jan-2026 Thursday Mandatory
+2 Sankranti 15-Jan-2026 Thursday Mandatory
+3 Republic Day 26-Jan-2026 Monday Mandatory
+4 Holi 04-Mar-2026 Wednesday Optional
+5 Ugadi 19-Mar-2026 Thursday Mandatory
+6 Ramzan 21-Mar-2026 Saturday Weekend
+7 Good Friday 03-Apr-2026 Friday Optional
+8 Bakrid 27-May-2026 Wednesday Optional
+9 Muharram 26-Jun-2026 Friday Optional
+10 Independence Day 15-Aug-2026 Saturday Weekend
+11 Ganesh Chaturthi 14-Sep-2026 Monday Mandatory
+12 Gandhi Jayanti 02-Oct-2026 Friday Optional/WFH
+13 Dussehra 20-Oct-2026 Tuesday Mandatory
+14 Diwali 08-Nov-2026 Sunday Weekend
+15 Christmas 25-Dec-2026 Friday Optional/WFH

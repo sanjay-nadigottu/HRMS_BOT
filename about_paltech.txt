@@ -1,0 +1,10 @@
+###DOC: About PalTech | about_paltech
+
+###SECTION:: Your Vision + Our Digital Craftsmanship = Recipe for Success
+PalTech is an offshore IT consulting firm specializing in digital transformational services for small, medium, and large organizations across industries. Driven by a core team of veteran innovation - hungry engineers and fueled by the immense possibilities of technological advancements, we have been powering innovation through empathy for over 20 years.
+
+###SECTION:: Our Mission
+We are on a mission to help businesses discover their strength in resilient and future-looking technology that propels them to their north star of success.
+
+###SECTION: Our Vision
+We exist to drive positive changes through technological innovations, for our customers, employees and in the communities, we are a part of.

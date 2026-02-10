@@ -1,0 +1,25 @@
+###DOC: Employee Referral Policy | employee_referal_policy
+
+###SECTION: Purpose
+The purpose of a referral program is to attract new employees to the PalTech family. Employee referral program helps to refer to a suitable and trustworthy candidate from their known network.
+
+###SECTION: Guidelines for employee referral:
+• An employee after noticing the organizations requirements can share the profile from their network to Referral@pal.tech
+• The referral employee will be informed only once the preferred candidate is finally selected
+• To be eligible for the referral bonus, the referred employee must remain with the company for at least 3 months after joining
+• Only an active employee is eligible to receive an employee referral bonus
+• All the managers, HR team and TA team are not eligible for referral bonuses.
+• If more than one employee has referred to the same candidate, the profile is shared to Referral@pal.tech and first would be considered for referral bonus.
+• No referral will be considered in case the candidate resume exists in the TA database.
+• The selection process shall happen on merit without any prejudice
+• The Hiring process will be kept confidential.
+• Referral should be made from the employee contacts only; no referral should be made with the help of any recruitment agency
+• There is no limit to the number of referrals made by the employee
+
+###SECTION: Referred Employee Level Referral Bonus:-
+grades : amount
+G8 & M1 above: Rs.50,000
+G6-G7: Rs.40,000
+G4-G5: Rs.35,000
+G2-G3: Rs.30,000
+G0-G1: Nil
